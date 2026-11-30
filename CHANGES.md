@@ -1,3 +1,7 @@
+### v0.31.0 - 2026-12-01
+
+- Updates for Cesium for Omniverse v0.31.0.
+
 ### v0.30.0 - 2026-11-02
 
 - Updates for Cesium for Omniverse v0.30.0.
